@@ -19,7 +19,7 @@ export default function About() {
           height={480}
           loading="lazy"
           decoding="async"
-          className="h-[200px] w-[200px] rounded-2xl object-cover object-top sm:h-[240px] sm:w-[240px]"
+          className="h-[200px] w-[200px] rounded-2xl object-cover object-center sm:h-[240px] sm:w-[240px]"
         />
         <div>
           <Eyebrow number="01" label={sections.about} className="mb-5" />
