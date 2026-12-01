@@ -1,7 +1,7 @@
 import { about, personal, sections } from "../data/content";
 import { useT } from "../context/SiteContext";
 import Eyebrow from "./Eyebrow";
-import meImage from "../images/about/me.webp";
+import meImage from "../images/about/me.jpeg";
 
 export default function About() {
   const t = useT();
